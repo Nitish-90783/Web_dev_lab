@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html{
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, blue,purple);
+            color: white;
+            line-height: 1.6;
+        }
+        .navbar{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px 50px;
+            position: fixed;
+            top: 0;
+            z-index: 5;
+            backdrop-filter: blur(10px);
+        }
+        .nav-head{
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .nav-link{
+            color: aquamarine;
+            background-color: lightcoral;
+            color: rgb(59, 72, 84);
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .nav-link a{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        .nav-link a{
+            color: gold;
+        }
+        .sec-1{
+            display: flex;
+            align-items: center;
+            gap:80px;
+            min-height: 100vh;
+            padding: 50px;
+            min-height: 100vh;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 120px 50px 60px;
+        }
+        .home-content{
+            flex: 1;
+        }
+        .profile-title{
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+        .profile-subtitle{
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+        .highlight{
+            color: gold;
+        }
+        .btn{
+            display: inline-block;
+            padding: 10px 30px;
+            background-color: linear-gradient(45def, red, pink);
+            border: none;
+            border-radius: 50px;
+            color: whitesmoke;
+            font-family: inherit;
+            font-size: 1.1rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transfrom 0.3 ease;
+        }
+        .btn:hover{
+            transform: translateY(-3px);
+        }
+        .home-image{
+            height: 320px;
+            width: 320px;
+            overflow: hidden;
+        }
+        .home-image img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .container{
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title{
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .section-line{
+            height: 4px;
+            width: 100px;
+            background: linear-gradient(45deg, #ff8a00, #e52e71);
+            margin: 0 auto 40px;
+            border-radius: 2px;
+        }
+        .sec-2{
+            padding: 100px 50px;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .about-content{
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .about-content p{
+            font-size: 1.2rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        .stats{
+            display: flex;
+            gap: 40px;
+        }
+        .stats-items{
+            flex: 1;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid;
+        }
+        .stats-items h3{
+            font-size: 2.5;
+            color: gold;
+            margin-bottom: 10px;
+        }
+        .stats-items:hover{
+            transform: translateY(-10px);
+        }
+        .skills{
+            padding: 100px 50px;
+
+        }
+        .skills-cont{
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        .skills-item{
+            margin-bottom: 20px;
+        }
+        .skills-info{
+            display: flex;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .skills-bar{
+            height: 12px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+        }
+        .progress-bar{
+            height: 100%;
+            width: 0;
+            background: linear-gradient(45deg, #ff8a00, #e52e71);
+            border-radius: 8px;
+        }
+        .html-css{
+            animation: fillHTML 1s ease forwards;
+        }
+        .js{
+            animation: fillJs 1s ease forwards;
+        }
+        .git{
+            animation: fillGit 1s ease forwards;
+        }
+        .anime{
+            animation: fillAnime 1s ease forwards;
+        }
+        @keyframes fillHtml{
+            0%{
+                width: 0;
+            }
+            100%{
+                width: 90%;
+            }
+        }
+        @keyframes fillJs{
+            
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-head">My Portfolio</div>
+        <div class="nav-link">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Project</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+    <section class="sec-1">
+        <div class="Home-content">
+            <h1 class="profile-title">Hi I'm Nitish<span class="highlight"></span></h1>
+            <p class="profile-subtitle">Fronted Developer exploring the world of design and open source. 
+             Turning ideas into interactive,user-friendly wed applications.</p>
+             <a href="#" class="btn btn-hero">View my work</a>
+        </div>
+        <div class="Home-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-1hN1sJLEoNlfZGKFglUi9D-gF0KynJgeBdlp3m_lGg&s=10" alt="Profile pic">
+        </div>
+    </section>
+    <section id="about" class="sec-2">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="section-line"></div>
+            <p>I am passionate Wed Developer who loves creating beautiful and functional wedsites. I enjoy turning complex problems into simple beautiful design.</p>
+            <p>When I am not coding, you can find me exploring new tech.</p>
+        </div>
+        <div class="stats">
+            <div class="stats-items">
+                <h3>20+</h3>
+                <p>Project Completed</p>
+            </div>       
+            <h3>4+</h3>
+            <p>Years of experience</p>
+         </div>
+         <div class="stats-item">
+            <h3>10+</h3>
+            <p>Technologies Mastered</p>
+         </div>
+    </section>
+    <section class="Skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="section-line"></div>
+            <div class="Skills-cont">
+                <div class="Skills-item">
+                    <div class="Skills-info">
+                        <span>HTML &amp; CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="progress-bar html-css"></div>
+                    </div>
+                </div>
+                     <div class="Skills-cont">
+                <div class="Skills-item">
+                    <div class="Skills-info">
+                        <span>Javascript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="progress-bar html-css"></div>
+                    </div>
+                </div>
+                     <div class="Skills-cont">
+                <div class="Skills-item">
+                    <div class="Skills-info">
+                        <span>Git and Github</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="progress-bar html-css"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
